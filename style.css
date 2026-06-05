@@ -1,0 +1,635 @@
+@charset "utf-8";
+/*
+Theme Name: XSnov2018
+Author: 纳姆网络
+Author URI: http://www.namu66.com  
+Description: 纳姆网络网站建设专用，官方网站：www.namu66.com，升级服务QQ448696976，手机号码18907337671。        
+Text Domain: xs
+*/
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, ins, kbd, q, s, samp, small, strike, sub, sup, tt, var, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, caption, tbody, tfoot, thead,figure {
+	border: 0;
+	font-size: 14px;
+	font-style: inherit;
+	font-weight: inherit;
+	outline: 0;
+	padding: 0;
+	margin: 0;
+	vertical-align: baseline;
+}
+body{
+    font-family: "Microsoft YaHei", Arial, Helvetica, sans-serif, '宋体';
+	background-color:#f5f5f5;
+}
+ul,li,ol {
+	list-style: none;
+	background: transparent;
+	margin-bottom:0;
+}
+b,strong{font-weight:bold;}
+a,a:focus{
+	text-decoration: none;
+	color: #666;
+}
+a:hover{
+    color: #4fb53d;
+	text-decoration: none;
+}
+
+a,button,input{ 
+outline: none;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: top;
+    -ms-interpolation-mode: bicubic;
+    border: 0;
+}
+textarea{
+	resize: vertical;
+}
+.alignleft {
+display:inline;
+float:left;
+margin-right:1.625em;
+}
+.alignright {
+display:inline;
+float:right;
+margin-left:1.625em;
+}
+.aligncenter {
+clear:both;
+display:block;
+margin-left:auto;
+margin-right:auto;
+}
+#header {
+    position: relative;
+}
+.header-logo img{
+	max-height:50px;
+	width:auto;
+}
+.search-box{
+	margin-top:10px;
+}
+.search-box .text{
+	    float: left;
+	width: 250px;
+    height: 34px;
+    padding: 0 10px 0 18px;
+    border: 2px solid #4fb53d;
+    border-right: none;
+    border-radius: 100px 0 0 100px;
+    background: 0 0;
+}
+.search-box .btn-search{
+    float: left;
+    width: 44px;
+    height: 34px;
+    border: 2px solid #4fb53d;
+    border-left: none;
+    border-radius: 0 100px 100px 0;
+	    background: 0 0;
+}
+.search-box .btn-search i{
+	font-size: 18px;
+    display: block;
+    width: 18px;
+    margin: 0 auto;
+    color: #4fb53d;
+    -webkit-text-stroke-width: .4px;
+}
+.header-menu{
+	position: relative;
+    z-index: 20;
+    background: #4fb53d;
+}
+.header-menu ul li{
+	font-size: 16px;
+    line-height: 50px;
+    position: relative;
+    z-index: 1;
+    float: left;
+    height: 47px;
+    margin-right: 23px;
+    cursor: pointer;
+    transition: border-bottom .3s;
+    border-bottom: 3px solid #4fb53d;
+}
+.header-menu ul li:hover {
+    height: 47px;
+    border-bottom: 3px solid #fff;
+}
+.header-menu ul li.right{
+	float:right;
+}
+.header-menu ul li a {
+    display: block;
+    color: #fff;
+}
+.inner{
+	padding: 20px;
+    border-radius: 6px;
+    background: #fff;
+}
+.inner h3 {
+	font-size:20px;
+	font-weight:bold;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #1a1a1a;
+}
+.section1 ul{
+	overflow:hidden;
+}
+.section1 ul li{
+	width:25%;
+	float:left;
+    padding: 24px 1%;
+	border-bottom: 1px solid #d8d8d8;
+}
+
+.book-img {
+	    float: left;
+    margin-right: 12px;
+    border: 1px solid #e6e6e6;
+}
+.section1 .book-img img{
+	max-height:100px;
+	max-width:80px;
+	overflow:hidden;
+}
+.section2 .book-img img{
+	max-height:100px;
+	max-width:80px;
+	overflow:hidden;
+}
+.book-info {
+    overflow: hidden;
+}
+.book-info h2 a{
+	display:block;
+	overflow: hidden;
+	font-size:16px;
+	line-height:21px;
+    height: 21px;
+    margin-top: -3px;
+    margin-bottom: 8px;
+}
+ .book-info p {
+	font-size:12px;
+	line-height:20px;
+    overflow: hidden;
+    height: 40px;
+    margin-bottom: 10px;
+ color: #666;
+ }
+.book-info .type {
+	font-size: 12px;
+    float: right;
+    overflow: hidden;
+    height: 18px;
+    padding: 0 3px;
+    text-align: center;
+    color: #a6a6a6;
+    border: 1px solid #e7e7e7;
+    border-radius: 1px;
+}
+.book-info .author{
+    overflow: hidden;
+    height: 18px;
+    margin-top: 1px;
+    padding-right: 10px;
+    white-space: nowrap;
+    color: #a6a6a6;
+	font-size: 12px;
+}
+.book-info .author i{
+	margin-right: 5px;
+}
+.section2{
+	overflow:hidden;
+}
+.section2 div.type{
+	width:25%;
+	float:left;
+    padding: 0 1% 24px;
+}
+.section2 .top .book-info h2 a{
+	    display: block;
+    overflow: hidden;
+    font-size: 16px;
+    line-height: 21px;
+    height: 21px;
+    margin-top: -3px;
+    margin-bottom: 8px;
+}
+.section2 ul li{
+	overflow:hidden;
+}
+.section2 ul li.top{
+	margin-top:15px;
+	padding-bottom: 5px;
+	margin-bottom:10px;
+    border-bottom: 1px solid #e6e6e6;
+}
+.section2 ul li.btm{
+	height:30px;
+	line-height:30px;
+}
+.section3  table{
+	width:100%;
+	overflow:hidden;
+}
+.section3  table tr{
+	border-bottom:1px solid #e6e6e6;
+}
+.section3  table tr td{
+	    height: 32px;
+		line-height:32px;
+}
+.section3  table .type {
+    max-width: 84px;
+    margin-left: -6px;
+    cursor: default;
+}
+.section3  table .time {
+    width: 100%;
+    text-align: right;
+}
+.section3  table a, .section3  table em {
+    display: inline-block;
+    overflow: hidden;
+    height: 32px;
+    vertical-align: middle;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+#footer{
+	background: #fff;
+    padding: 20px 0;
+}
+ .friend-link a, .friend-link em {
+    font-size: 12px;
+    display: inline-block;
+}
+.friend-link a,.footer-menu ul li a{
+    font-size: 12px;
+    line-height: 18px;
+    margin-right: 16px;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+	    display: inline-block;
+}
+.footer-menu ul li{display:inline-block;}
+.footer-menu ul li a {
+    color: #666;
+}
+.friend-link em {
+	    color: #1a1a1a;
+    margin-right: 16px;
+}
+ .copy-right p{
+    overflow: hidden;
+	line-height:1.8;
+    color: #666;
+}
+.wechat{
+	max-width:150px;
+	margin:auto;
+}
+.book-main{
+	overflow:hidden;
+}
+.book-main .book-img {
+    float: left;
+    border: none;
+}
+.book-main .book-info h1 {
+	font-size:28px;
+	line-height:38px;
+	font-weight:800;
+    overflow: hidden;
+    height: 38px;
+    margin-bottom: 8px;
+}
+.book-main .book-info h1 em {
+		font-weight:400;
+	line-height:38px;
+    margin-left: 3px;
+}
+.tag-box a{
+    color: #2972cc;
+    border: 1px solid #4284ed;
+    display: inline-block;
+    padding: 0 5px;
+    text-align: center;
+	margin-right: 10px;
+}
+.book-main  .book-info .total {
+    margin-bottom: 5px;
+}
+.total span {
+    font: 18px/20px Arial;
+    margin-top: -2px;
+    margin-right: 5px;
+    color: #1a1a1a;
+}
+.total em {
+    font: 12px/20px PingFangSC-Regular,'-apple-system',Simsun;
+}
+.total i {
+    font-size: 16px;
+    margin: -3px 10px 0;
+    color: #a6a6a6;
+	    font-style: normal;
+}
+.intro {
+    overflow: hidden;
+    height: 72px;
+    margin-bottom: 20px;
+	 font: 14px/24px PingFangSC-Regular,'-apple-system',Simsun;
+}
+.green-btn{
+	    font: 14px/34px PingFangSC-Regular,'-apple-system',Simsun;
+    display: inline-block;
+    width: 120px;
+    height: 34px;
+    margin-right: 20px;
+    text-align: center;
+    vertical-align: middle;
+    border-width: 1px;
+    border-style: solid;
+	color: #fff;
+    border-radius: 100px!important;
+    background: #4fb53d;
+}
+.green-btn:hover{
+    background: #489f38;
+	color:#fff;
+}
+.book-nav{
+	overflow:hidden;
+}
+.book-nav ul li{
+	line-height:48px;
+    float: left;
+    overflow: hidden;
+    height: 47px;
+    text-align: center;
+}
+.book-nav ul li.act{
+	    margin-bottom: -1px;
+    border-bottom: 2px solid #4fb53d;
+}
+.book-nav ul li a {
+		font-size:18px;
+    display: block;
+    overflow: hidden;
+    padding: 0 20px;
+    color: #1a1a1a;
+}
+.book-catalog{
+	overflow:hidden;
+}
+.book-catalog h3{
+    border-bottom: 1px solid #e6e6e6;
+}
+.book-catalog ul li{
+	float:left;
+	width:33.33%;
+    float: left;
+    overflow: hidden;
+	line-height:40px;
+    height: 40px;
+    padding-right: 60px;
+    border-bottom: 1px solid #ebebeb;
+}
+.singe-bg{
+    background: #ede7da url(images/bg.png) repeat;
+}
+.content article{
+	padding: 60px;
+    min-height: 600px;
+    margin-bottom: 24px;
+	margin-top:24px;
+    border: 1px solid #d8d8d8;
+    background: url(images/basic_bg.edf95.png) repeat;
+}
+.single-header{
+    position: relative;
+    z-index: 5;
+    margin-bottom: 20px;
+}
+.single-header h1 {
+    font: 24px/32px PingFangSC-Regular,HelveticaNeue-Light,'Helvetica Neue Light','Microsoft YaHei',sans-serif;
+    overflow: hidden;
+    height: 32px;
+    margin-bottom: 12px;
+}
+.single-meta span{
+    font-family: PingFangSC-Regular,HelveticaNeue-Light,'Helvetica Neue Light','Microsoft YaHei',sans-serif;
+    margin-right: 16px;
+    color: #999;
+    color: rgba(0,0,0,.4);
+	font-size:12px;
+}
+.single-meta span a{
+	  color: #999;
+    color: rgba(0,0,0,.4);
+	font-size:12px;
+}
+.single-meta span a:hover{
+	   color: #4fb53d;
+}
+.entry-content p {
+	    font-size: 18px;
+    line-height: 1.8;
+    overflow: hidden;
+    margin: .8em 0;
+	text-indent:2rem;
+}
+.nav-single{
+    height: 70px;
+    margin-bottom: 24px;
+    border: 1px solid #d8d8d8;
+    background: url(images/basic_bg.edf95.png) repeat;
+}
+.nav-single a{
+	   text-align: center;
+    font: 18px/70px PingFangSC-Regular,HelveticaNeue-Light,'Helvetica Neue Light','Microsoft YaHei',sans-serif;
+    width: 32%;
+	    display: inline-block;
+    vertical-align: middle;
+    letter-spacing: normal;
+    word-spacing: normal;
+}
+.nav-single a:hover {
+    color: #1a1a1a;
+    background: #ede9e1;
+    background: rgba(0,0,0,.03);
+}
+.nav-single a.none {
+    cursor: default;
+    color: #ccc;
+    background: 0 0;
+}
+.page-nav {
+    text-align: center;
+    line-height: 28px;
+}
+.page-nav a, .page-nav span {
+    display: inline-block;
+    height: 28px;
+    border: 1px solid #4fb53d;
+    padding: 0 10px;
+    font-size: 14px;
+    color: #595959;
+    margin: 0 1px;
+    vertical-align: top;
+}
+.page-nav .current {
+    background: #4fb53d;
+    color: #fff;
+    text-decoration: none;
+    height: 28px;
+    line-height: 28px;
+    border: 1px solid #4fb53d;
+}
+
+.page-content p{
+  margin: 0 0 10px;
+  line-height: 1.75;
+}
+.page-content p strong{
+  margin: 0 0 10px;
+  line-height: 1.75;
+}
+.page-content h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0px 15px;
+}
+.page-content h2:first-child{
+    margin: 0px 0px 15px;
+}
+.page-content h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 20px 0px 15px;
+}
+.page-content h3:first-child{
+    margin: 0px 0px 15px;
+}
+.page-content a {
+  color: #ED5565;
+  text-decoration: none;
+}
+.page-content ul {
+  list-style: disc;
+  margin-bottom: 1rem;
+  margin: 0 0 15px 40px;
+}
+.page-content ul li {
+  list-style: disc;
+  color: #31424e;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.page-content ol {
+  list-style: disc;
+  margin-bottom: 1rem;
+  margin: 0 0 15px 40px;
+}
+.page-content ol li {
+  list-style: disc;
+  color: #31424e;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.page-content blockquote {
+  border-left: 5px solid #eee;
+  margin: 20px;
+  padding: 5px 10px;
+  clear: both;
+}
+p.wp-caption-text{
+	    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+#header .button {
+    position: absolute;
+    padding: 10px;
+    right: 15px;
+    top: 60%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+.button .menu-toggle {
+    width: 18px;
+    height: 14px;
+    display: block;
+    position: relative;
+}
+.button .menu-toggle span {
+    position: absolute;
+    top: 50%;
+    margin-top: -1px;
+    width: 100%;
+    height: 2px;
+    background-color: #4c5462;
+    transition: -webkit-transform 0.14s ease;
+    transition: transform 0.14s ease;
+    transition: transform 0.14s ease, -webkit-transform 0.14s ease;
+}
+
+.button .menu-toggle span:after, .button .menu-toggle span:before {
+	content: '';
+	width: 18px;
+	height: 2px;
+	background-color: #4c5462;
+	border-radius: 0px;
+	position: absolute;
+}
+
+.button .menu-toggle span:before {
+	top: -6px;
+}
+
+.button .menu-toggle span:after {
+	bottom: -6px;
+}
+
+.button .menu-toggle span:before {
+	transition: top 0.14s ease 0.14s;
+}
+
+.button .menu-toggle span:after {
+	transition: bottom 0.14s ease 0.14s,-webkit-transform 0.14s ease;
+	transition: transform 0.14s ease,bottom 0.14s ease 0.14s;
+	transition: transform 0.14s ease,bottom 0.14s ease 0.14s,-webkit-transform 0.14s ease;
+}
+
+.button.active .menu-toggle span {
+	-webkit-transform: rotate(45deg);
+	transform: rotate(45deg);
+	transition: -webkit-transform 0.14s ease 0.14s;
+	transition: transform 0.14s ease 0.14s;
+	transition: transform 0.14s ease 0.14s, -webkit-transform 0.14s ease 0.14s;
+}
+
+.button.active .menu-toggle span:after {
+	bottom: 0;
+	-webkit-transform: rotate(-90deg);
+	transform: rotate(-90deg);
+	transition: bottom 0.14s ease,-webkit-transform 0.14s ease 0.14s;
+	transition: bottom 0.14s ease,transform 0.14s ease 0.14s;
+	transition: bottom 0.14s ease,transform 0.14s ease 0.14s,-webkit-transform 0.14s ease 0.14s;
+}
+
+.button.active .menu-toggle span:before {
+	top: 0;
+	transition: top 0.14s ease;
+}
